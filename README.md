@@ -1,5 +1,7 @@
 # Andy Chang | Model Portfolio
 
+Live: https://andychang-modelingportfolio.vercel.app
+
 Next.js (App Router) + Tailwind. Every photo, caption and stat lives in `content/portfolio.json`. No component edits are needed to change content.
 
 ## Run locally
