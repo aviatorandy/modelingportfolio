@@ -164,14 +164,15 @@
       "order": 7
     },
     {
-      "src": "/photos/campaign/kia-driver.jpg",
-      "width": 1290,
-      "height": 1205,
+      "src": "/photos/campaign/kia-k4-reel.jpg",
+      "width": 720,
+      "height": 1280,
       "section": "campaign",
       "caption": "Kia, 2025 K4 campaign",
-      "alt": "Andy Chang, Kia, 2025 K4 campaign",
+      "alt": "Andy Chang, Kia 2025 K4 Instagram reel",
       "order": 9,
-      "link": "https://www.instagram.com/p/DCPRoHMuFRP/"
+      "link": "https://www.instagram.com/p/DCHsAStykaC/",
+      "video": "/video/kia-k4.mp4"
     },
     {
       "src": "/photos/campaign/vacation-sweatshirt.jpg",
