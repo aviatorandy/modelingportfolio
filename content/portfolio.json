@@ -152,7 +152,7 @@
       "section": "campaign",
       "caption": "Adidas, apparel campaign with Agron",
       "alt": "Andy Chang, Adidas apparel campaign with Agron",
-      "order": 5
+      "order": 6
     },
     {
       "src": "/photos/campaign/adidas-van.jpg",
@@ -161,7 +161,7 @@
       "section": "campaign",
       "caption": "Adidas, apparel campaign with Agron",
       "alt": "Andy Chang, Adidas apparel campaign with Agron",
-      "order": 6
+      "order": 7
     },
     {
       "src": "/photos/campaign/kia-driver.jpg",
@@ -170,7 +170,7 @@
       "section": "campaign",
       "caption": "Kia, sedan campaign",
       "alt": "Andy Chang, Kia, sedan campaign",
-      "order": 7
+      "order": 8
     },
     {
       "src": "/photos/campaign/vacation-sweatshirt.jpg",
@@ -179,7 +179,7 @@
       "section": "campaign",
       "caption": "Vacation, The Vacation Sweatshirt",
       "alt": "Andy Chang, Vacation, The Vacation Sweatshirt",
-      "order": 8
+      "order": 9
     },
     {
       "src": "/photos/campaign/vacation-tank.jpg",
@@ -188,7 +188,7 @@
       "section": "campaign",
       "caption": "Vacation, Classic Lotion tank",
       "alt": "Andy Chang, Vacation, Classic Lotion tank",
-      "order": 9
+      "order": 10
     },
     {
       "src": "/photos/campaign/boulevard-headshot.jpg",
@@ -197,7 +197,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 10
+      "order": 11
     },
     {
       "src": "/photos/campaign/boulevard-phone.jpg",
@@ -206,7 +206,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 11
+      "order": 12
     },
     {
       "src": "/photos/campaign/boulevard-purple-headshot.jpg",
@@ -215,7 +215,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 12
+      "order": 13
     },
     {
       "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
@@ -224,7 +224,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
-      "order": 13,
+      "order": 14,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -234,7 +234,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
-      "order": 14,
+      "order": 15,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -244,7 +244,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 15
+      "order": 16
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -253,7 +253,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 16
+      "order": 17
     },
     {
       "src": "/photos/editorial/portrait-tank-bw.jpg",
@@ -325,7 +325,7 @@
       "shoot": "Chinatown",
       "caption": "Chinatown, film",
       "alt": "Andy Chang, Chinatown, film",
-      "order": 7
+      "order": 9
     },
     {
       "src": "/photos/editorial/rooftop-bw-hand-on-neck.jpg",
@@ -335,7 +335,7 @@
       "shoot": "Rooftop",
       "caption": "Rooftop",
       "alt": "Andy Chang, Rooftop",
-      "order": 8
+      "order": 10
     },
     {
       "src": "/photos/editorial/downtown-white-shirt-full-length.jpg",
@@ -345,7 +345,7 @@
       "shoot": "Downtown",
       "caption": "Downtown",
       "alt": "Andy Chang, Downtown",
-      "order": 9
+      "order": 11
     },
     {
       "src": "/photos/editorial/downtown-turtleneck.jpg",
@@ -355,7 +355,7 @@
       "shoot": "Downtown",
       "caption": "Downtown, black turtleneck",
       "alt": "Andy Chang in a black turtleneck leaning on a ledge downtown",
-      "order": 10
+      "order": 12
     },
     {
       "src": "/photos/digitals/front.jpg",
@@ -401,6 +401,33 @@
       "caption": "Front, longer hair",
       "alt": "Andy Chang digital, front, longer hair, white tank",
       "order": 5
+    },
+    {
+      "src": "/photos/campaign/canmak-hoodie.jpg",
+      "width": 1080,
+      "height": 1335,
+      "section": "campaign",
+      "caption": "Canmak, makgeolli campaign",
+      "alt": "Andy Chang, Canmak, makgeolli campaign",
+      "order": 5
+    },
+    {
+      "src": "/photos/editorial/runway-leather.jpg",
+      "width": 828,
+      "height": 1238,
+      "section": "editorial",
+      "caption": "Runway, fall wellness show, Los Angeles",
+      "alt": "Andy Chang on the runway, Runway, fall wellness show, Los Angeles",
+      "order": 7
+    },
+    {
+      "src": "/photos/editorial/runway-denim-red.jpg",
+      "width": 1080,
+      "height": 1920,
+      "section": "editorial",
+      "caption": "Runway, fall wellness show, Los Angeles",
+      "alt": "Andy Chang backstage, Runway, fall wellness show, Los Angeles",
+      "order": 8
     }
   ]
 }
