@@ -11,14 +11,35 @@ function Thumb({ p, onOpen, sizes, caption }: { p: Photo; onOpen: () => void; si
   return (
     <figure className="break-inside-avoid">
       <button onClick={onOpen} className="block w-full overflow-hidden bg-line/40" aria-label={`Open ${p.caption}`}>
-        <Image
-          src={p.src}
-          alt={p.alt}
-          width={p.width}
-          height={p.height}
-          sizes={sizes}
-          className="h-auto w-full transition-opacity duration-300 hover:opacity-90"
-        />
+        {p.video ? (
+          <span className="relative block">
+            <video
+              src={p.video}
+              poster={p.src}
+              width={p.width}
+              height={p.height}
+              muted
+              loop
+              autoPlay
+              playsInline
+              preload="metadata"
+              aria-label={p.alt}
+              className="h-auto w-full"
+            />
+            <span className="absolute bottom-2 left-2 bg-white/90 px-2 py-1 text-[10px] uppercase tracking-[0.2em] text-ink">
+              Video
+            </span>
+          </span>
+        ) : (
+          <Image
+            src={p.src}
+            alt={p.alt}
+            width={p.width}
+            height={p.height}
+            sizes={sizes}
+            className="h-auto w-full transition-opacity duration-300 hover:opacity-90"
+          />
+        )}
       </button>
       {caption && <figcaption className="mt-2 text-xs tracking-wide text-muted">{p.caption}</figcaption>}
     </figure>

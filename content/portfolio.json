@@ -324,6 +324,16 @@
       "caption": "Night, shot on film",
       "alt": "Andy Chang in a white tank leaning against a red door at night",
       "order": 12.5
+    },
+    {
+      "src": "/photos/campaign/amex-coachella.jpg",
+      "video": "/video/amex-coachella.mp4",
+      "width": 720,
+      "height": 1280,
+      "section": "campaign",
+      "caption": "American Express, Coachella festival campaign",
+      "alt": "Andy Chang in an American Express Coachella campaign video",
+      "order": 0
     }
   ]
 }

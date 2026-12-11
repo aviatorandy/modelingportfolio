@@ -11,6 +11,8 @@ export type Photo = {
   alt: string;
   order: number;
   shoot?: string;
+  /** Optional video path. `src` is then the cover frame. */
+  video?: string;
 };
 
 export type Stat = { label: string; value: string | null };

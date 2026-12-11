@@ -58,16 +58,30 @@ export default function Lightbox({ photos, index, onChange }: Props) {
       </div>
 
       <div className="relative flex-1" onClick={() => onChange(null)}>
-        <Image
-          key={p.src}
-          src={p.src}
-          alt={p.alt}
-          fill
-          sizes="100vw"
-          priority
-          className="object-contain px-2 md:px-20"
-          onClick={(e) => e.stopPropagation()}
-        />
+        {p.video ? (
+          <video
+            key={p.video}
+            src={p.video}
+            poster={p.src}
+            controls
+            autoPlay
+            playsInline
+            aria-label={p.alt}
+            className="absolute inset-0 h-full w-full object-contain px-2 md:px-20"
+            onClick={(e) => e.stopPropagation()}
+          />
+        ) : (
+          <Image
+            key={p.src}
+            src={p.src}
+            alt={p.alt}
+            fill
+            sizes="100vw"
+            priority
+            className="object-contain px-2 md:px-20"
+            onClick={(e) => e.stopPropagation()}
+          />
+        )}
         {count > 1 && (
           <>
             <button
