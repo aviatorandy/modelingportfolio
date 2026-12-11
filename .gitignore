@@ -1,2 +1,3 @@
-# Unsorted photos waiting for approval. Repo is public, so these stay local.
-photos/_incoming/
+# Photos stay local until the curated list is approved (repo is public).
+photos/*
+!photos/.gitkeep
