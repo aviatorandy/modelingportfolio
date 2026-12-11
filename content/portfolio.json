@@ -219,8 +219,8 @@
     },
     {
       "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
-      "width": 669,
-      "height": 1024,
+      "width": 1302,
+      "height": 2000,
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
@@ -229,8 +229,8 @@
     },
     {
       "src": "/photos/editorial/lifestyle-white-sweatshirt.jpg",
-      "width": 694,
-      "height": 1024,
+      "width": 1356,
+      "height": 2000,
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
@@ -244,7 +244,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 16
+      "order": 17
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -253,7 +253,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 17
+      "order": 18
     },
     {
       "src": "/photos/editorial/portrait-tank-bw.jpg",
@@ -428,6 +428,16 @@
       "caption": "Runway, fall wellness show, Los Angeles",
       "alt": "Andy Chang backstage, Runway, fall wellness show, Los Angeles",
       "order": 8
+    },
+    {
+      "src": "/photos/campaign/sacred-imagination-hoodie.jpg",
+      "width": 1304,
+      "height": 2000,
+      "section": "campaign",
+      "caption": "Sacred Imagination, apparel campaign, California",
+      "alt": "Andy Chang in a Sacred Imagination patchwork hoodie outdoors",
+      "order": 16,
+      "link": "https://www.instagram.com/sacredimagination/"
     }
   ]
 }
