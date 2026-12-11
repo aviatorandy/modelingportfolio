@@ -278,13 +278,13 @@
       "order": 2
     },
     {
-      "src": "/photos/editorial/white-tank-studio-eleni.jpg",
+      "src": "/photos/editorial/white-tank-studio.jpg",
       "width": 1000,
       "height": 1333,
       "section": "editorial",
-      "shoot": "Studio, shot by Eleni",
-      "caption": "Studio, shot by Eleni",
-      "alt": "Andy Chang in a white tank, studio portrait by Eleni",
+      "shoot": "Studio",
+      "caption": "Studio, white tank",
+      "alt": "Andy Chang in a white tank, studio portrait",
       "order": 3
     },
     {
