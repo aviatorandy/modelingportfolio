@@ -278,13 +278,13 @@
       "order": 2
     },
     {
-      "src": "/photos/editorial/leather-studio-headshot.jpg",
-      "width": 1393,
-      "height": 2000,
+      "src": "/photos/editorial/white-tank-studio-eleni.jpg",
+      "width": 1000,
+      "height": 1333,
       "section": "editorial",
-      "shoot": "Studio",
-      "caption": "Studio, leather",
-      "alt": "Andy Chang, Studio, leather",
+      "shoot": "Studio, shot by Eleni",
+      "caption": "Studio, shot by Eleni",
+      "alt": "Andy Chang in a white tank, studio portrait by Eleni",
       "order": 3
     },
     {
