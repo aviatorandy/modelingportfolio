@@ -11,7 +11,7 @@ const siteUrl =
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
 
 const title = `${model.name} | ${model.tagline}`;
-const description = `${model.name} is a ${model.tagline.toLowerCase()}. Campaigns for American Express, Samsung, Adidas, Kia, Canmak, Vacation, Boulevard, Sacred Imagination and Hyphen Apparel.`;
+const description = `${model.name} is a ${model.tagline.toLowerCase()}. Campaigns for American Express x Coachella, Samsung, Adidas, Kia, Canmak, Vacation, Boulevard, Sacred Imagination and Hyphen Apparel.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
