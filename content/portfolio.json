@@ -182,13 +182,22 @@
       "order": 8
     },
     {
+      "src": "/photos/campaign/vacation-tank.jpg",
+      "width": 888,
+      "height": 881,
+      "section": "campaign",
+      "caption": "Vacation, Classic Lotion tank",
+      "alt": "Andy Chang, Vacation, Classic Lotion tank",
+      "order": 9
+    },
+    {
       "src": "/photos/campaign/boulevard-headshot.jpg",
       "width": 1618,
       "height": 2000,
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 9
+      "order": 10
     },
     {
       "src": "/photos/campaign/boulevard-phone.jpg",
@@ -197,7 +206,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 10
+      "order": 11
     },
     {
       "src": "/photos/campaign/boulevard-purple-headshot.jpg",
@@ -206,7 +215,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 11
+      "order": 12
     },
     {
       "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
@@ -215,7 +224,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
-      "order": 12,
+      "order": 13,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -225,7 +234,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
-      "order": 13,
+      "order": 14,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -235,7 +244,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 14
+      "order": 15
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -244,7 +253,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 15
+      "order": 16
     },
     {
       "src": "/photos/editorial/portrait-tank-bw.jpg",
@@ -254,7 +263,7 @@
       "shoot": "Portrait",
       "caption": "Portrait, black and white",
       "alt": "Andy Chang black and white portrait in a white tank",
-      "order": 16
+      "order": 1
     },
     {
       "src": "/photos/editorial/red-door-night.jpg",
@@ -264,7 +273,7 @@
       "shoot": "Night, Film",
       "caption": "Night, shot on film",
       "alt": "Andy Chang in a white tank leaning against a red door at night",
-      "order": 17
+      "order": 2
     },
     {
       "src": "/photos/editorial/leather-studio-headshot.jpg",
@@ -274,7 +283,7 @@
       "shoot": "Studio",
       "caption": "Studio, leather",
       "alt": "Andy Chang, Studio, leather",
-      "order": 18
+      "order": 3
     },
     {
       "src": "/photos/editorial/leather-studio-eye-contact.jpg",
@@ -284,7 +293,7 @@
       "shoot": "Studio",
       "caption": "Studio, leather",
       "alt": "Andy Chang, Studio, leather",
-      "order": 19
+      "order": 4
     },
     {
       "src": "/photos/editorial/suit-wood-eye-contact.jpg",
@@ -294,7 +303,7 @@
       "shoot": "Blue Velvet, Ashley Noelle Edwards",
       "caption": "Blue Velvet editorial, Ashley Noelle Edwards, Los Angeles",
       "alt": "Andy Chang in a black tuxedo for the Blue Velvet editorial by Ashley Noelle Edwards",
-      "order": 20,
+      "order": 5,
       "link": "https://www.ashleynoelleedwards.com/"
     },
     {
@@ -305,7 +314,7 @@
       "shoot": "Blue Velvet, Ashley Noelle Edwards",
       "caption": "Blue Velvet editorial, Ashley Noelle Edwards, Los Angeles",
       "alt": "Andy Chang in a black tuxedo for the Blue Velvet editorial by Ashley Noelle Edwards",
-      "order": 21,
+      "order": 6,
       "link": "https://www.ashleynoelleedwards.com/"
     },
     {
@@ -316,7 +325,7 @@
       "shoot": "Chinatown",
       "caption": "Chinatown, film",
       "alt": "Andy Chang, Chinatown, film",
-      "order": 22
+      "order": 7
     },
     {
       "src": "/photos/editorial/rooftop-bw-hand-on-neck.jpg",
@@ -326,7 +335,7 @@
       "shoot": "Rooftop",
       "caption": "Rooftop",
       "alt": "Andy Chang, Rooftop",
-      "order": 23
+      "order": 8
     },
     {
       "src": "/photos/editorial/downtown-white-shirt-full-length.jpg",
@@ -336,7 +345,7 @@
       "shoot": "Downtown",
       "caption": "Downtown",
       "alt": "Andy Chang, Downtown",
-      "order": 24
+      "order": 9
     },
     {
       "src": "/photos/editorial/downtown-turtleneck.jpg",
@@ -346,7 +355,7 @@
       "shoot": "Downtown",
       "caption": "Downtown, black turtleneck",
       "alt": "Andy Chang in a black turtleneck leaning on a ledge downtown",
-      "order": 25
+      "order": 10
     },
     {
       "src": "/photos/digitals/front.jpg",
@@ -355,7 +364,7 @@
       "section": "digitals",
       "caption": "Front",
       "alt": "Andy Chang, Front",
-      "order": 26
+      "order": 1
     },
     {
       "src": "/photos/digitals/three-quarter.jpg",
@@ -364,7 +373,7 @@
       "section": "digitals",
       "caption": "Three-quarter",
       "alt": "Andy Chang, Three-quarter",
-      "order": 27
+      "order": 2
     },
     {
       "src": "/photos/digitals/side.jpg",
@@ -373,7 +382,7 @@
       "section": "digitals",
       "caption": "Side",
       "alt": "Andy Chang, Side",
-      "order": 28
+      "order": 3
     },
     {
       "src": "/photos/digitals/waist-up.jpg",
@@ -382,7 +391,7 @@
       "section": "digitals",
       "caption": "Waist up",
       "alt": "Andy Chang, Waist up",
-      "order": 29
+      "order": 4
     },
     {
       "src": "/photos/digitals/front-longer-hair.jpg",
@@ -391,7 +400,7 @@
       "section": "digitals",
       "caption": "Front, longer hair",
       "alt": "Andy Chang digital, front, longer hair, white tank",
-      "order": 30
+      "order": 5
     }
   ]
 }
