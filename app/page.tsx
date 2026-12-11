@@ -21,7 +21,9 @@ function SectionTitle({ id, title, note }: { id: string; title: string; note?: s
 
 export default function Home() {
   const campaigns = bySection("campaign");
-  const brands = new Set(campaigns.map((p) => p.caption.split(",")[0])).size;
+  // Brand = caption text before the first comma, in campaign order.
+  const brandList = [...new Set(campaigns.map((p) => p.caption.split(",")[0].trim()))];
+  const brands = brandList.length;
 
   return (
     <main className="mx-auto max-w-6xl px-5 md:px-10">
@@ -47,6 +49,10 @@ export default function Home() {
         <p className="mt-2 text-sm text-muted">
           {filledStats.slice(0, 2).map((s) => s.value).join(" · ")}
         </p>
+        <a href="#campaigns" className="mt-6 block max-w-3xl text-sm leading-relaxed text-ink md:text-base">
+          <span className="mr-2 text-xs uppercase tracking-[0.2em] text-muted">Campaigns</span>
+          {brandList.join(" · ")}
+        </a>
 
         <div className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
           {hero.map((p, i) => (
