@@ -269,13 +269,13 @@
       "order": 21
     },
     {
-      "src": "/photos/editorial/downtown-sweater-ledge.jpg",
+      "src": "/photos/editorial/downtown-turtleneck.jpg",
       "width": 1334,
       "height": 2000,
       "section": "editorial",
       "shoot": "Downtown",
-      "caption": "Downtown",
-      "alt": "Andy Chang, Downtown",
+      "caption": "Downtown, black turtleneck",
+      "alt": "Andy Chang in a black turtleneck leaning on a ledge downtown",
       "order": 22
     },
     {
@@ -313,6 +313,15 @@
       "caption": "Waist up",
       "alt": "Andy Chang, Waist up",
       "order": 26
+    },
+    {
+      "src": "/photos/digitals/front-longer-hair.jpg",
+      "width": 1200,
+      "height": 1600,
+      "section": "digitals",
+      "caption": "Front, longer hair",
+      "alt": "Andy Chang digital, front, longer hair, white tank",
+      "order": 27
     }
   ]
 }

@@ -55,9 +55,12 @@ export default function Gallery({ photos, layout, showCaptions = false }: Props)
     );
   } else {
     body = (
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
-        {photos.map((p) => (
-          <Thumb key={p.src} p={p} onOpen={() => open(p)} sizes="(min-width: 768px) 25vw, 50vw" caption={showCaptions} />
+      <div className={`grid grid-cols-2 gap-3 md:gap-5 ${gridCols(photos.length)}`}>
+        {photos.map((p, i) => (
+          // Odd count on a 2-column phone grid: let the first photo span the row so none is orphaned.
+          <div key={p.src} className={photos.length % 2 === 1 && i === 0 ? "col-span-2 md:col-span-1" : undefined}>
+            <Thumb p={p} onOpen={() => open(p)} sizes="(min-width: 768px) 25vw, 50vw" caption={showCaptions} />
+          </div>
         ))}
       </div>
     );
@@ -69,4 +72,11 @@ export default function Gallery({ photos, layout, showCaptions = false }: Props)
       <Lightbox photos={photos} index={index} onChange={setIndex} />
     </>
   );
+}
+
+// Desktop columns that divide the count evenly, so no row is left with a single photo.
+function gridCols(n: number) {
+  if (n === 5) return "md:grid-cols-5";
+  if (n === 3 || n === 6) return "md:grid-cols-3";
+  return "md:grid-cols-4";
 }
