@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink font-sans antialiased; }
+::selection { @apply bg-ink text-white; }
+
+@media print {
+  @page { size: letter landscape; margin: 0.4in; }
+  .no-print { display: none !important; }
+}

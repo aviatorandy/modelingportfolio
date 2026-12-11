@@ -1,3 +1,12 @@
-# Photos stay local until the curated list is approved (repo is public).
+# Raw photo sorting folders stay local. Site images live in public/photos.
 photos/*
 !photos/.gitkeep
+
+node_modules/
+.next/
+out/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
