@@ -119,7 +119,13 @@ export default function Home() {
             {model.agency && (
               <p>
                 <span className="block text-xs uppercase tracking-[0.2em] text-muted">Agency</span>
-                {model.agency}
+                {model.agencyUrl ? (
+                  <a href={model.agencyUrl} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">
+                    {model.agency} ↗
+                  </a>
+                ) : (
+                  model.agency
+                )}
               </p>
             )}
             <p>

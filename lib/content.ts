@@ -27,6 +27,7 @@ export const model = data.model as {
   instagram: string;
   tiktok: string;
   agency: string | null;
+  agencyUrl?: string;
   stats: Stat[];
   skills?: { label: string; items: string[] }[];
 };
