@@ -170,7 +170,7 @@
       "section": "campaign",
       "caption": "Kia, 2025 K4 campaign",
       "alt": "Andy Chang, Kia 2025 K4 Instagram reel",
-      "order": 9,
+      "order": 10,
       "link": "https://www.instagram.com/p/DCHsAStykaC/",
       "video": "/video/kia-k4.mp4"
     },
@@ -181,7 +181,7 @@
       "section": "campaign",
       "caption": "Vacation, The Vacation Sweatshirt",
       "alt": "Andy Chang, Vacation, The Vacation Sweatshirt",
-      "order": 10
+      "order": 11
     },
     {
       "src": "/photos/campaign/vacation-tank.jpg",
@@ -190,7 +190,7 @@
       "section": "campaign",
       "caption": "Vacation, Classic Lotion tank",
       "alt": "Andy Chang, Vacation, Classic Lotion tank",
-      "order": 11
+      "order": 12
     },
     {
       "src": "/photos/campaign/boulevard-headshot.jpg",
@@ -199,7 +199,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 12
+      "order": 13
     },
     {
       "src": "/photos/campaign/boulevard-phone.jpg",
@@ -208,7 +208,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 13
+      "order": 14
     },
     {
       "src": "/photos/campaign/boulevard-purple-headshot.jpg",
@@ -217,7 +217,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 14
+      "order": 15
     },
     {
       "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
@@ -226,7 +226,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
-      "order": 15,
+      "order": 16,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -236,7 +236,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
-      "order": 16,
+      "order": 17,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -246,7 +246,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 18
+      "order": 19
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -255,7 +255,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 19
+      "order": 20
     },
     {
       "src": "/photos/editorial/portrait-tank-bw.jpg",
@@ -438,7 +438,7 @@
       "section": "campaign",
       "caption": "Sacred Imagination, apparel campaign, California",
       "alt": "Andy Chang in a Sacred Imagination patchwork hoodie outdoors",
-      "order": 17,
+      "order": 18,
       "link": "https://www.instagram.com/sacredimagination/"
     },
     {
@@ -450,6 +450,16 @@
       "alt": "Andy Chang driving, Kia, 2025 K4 campaign",
       "link": "https://www.instagram.com/p/DCPRoHMuFRP/",
       "order": 8
+    },
+    {
+      "src": "/photos/campaign/kia-k4-leaning.jpg",
+      "width": 1080,
+      "height": 1080,
+      "section": "campaign",
+      "caption": "Kia, 2025 K4 campaign",
+      "alt": "Andy Chang leaning on a Kia K4, Kia, 2025 K4 campaign",
+      "link": "https://www.instagram.com/p/DBgzTiMuwQ6/",
+      "order": 9
     }
   ]
 }
