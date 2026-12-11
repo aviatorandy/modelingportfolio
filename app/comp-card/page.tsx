@@ -33,7 +33,7 @@ export default function CompCard() {
               </div>
             ))}
           </div>
-          <dl className="mt-4 grid grid-cols-3 gap-x-4 gap-y-2 text-xs sm:grid-cols-5">
+          <dl className="mt-4 grid grid-cols-3 gap-x-4 gap-y-2 text-xs sm:grid-cols-6">
             {filledStats.map((s) => (
               <div key={s.label}>
                 <dt className="text-[10px] uppercase tracking-[0.2em] text-muted">{s.label}</dt>

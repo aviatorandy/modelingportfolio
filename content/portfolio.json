@@ -17,6 +17,10 @@
         "value": "210 lbs"
       },
       {
+        "label": "Suit",
+        "value": "44L"
+      },
+      {
         "label": "Shirt",
         "value": "XL"
       },
@@ -27,18 +31,6 @@
       {
         "label": "Shoe",
         "value": "10.5"
-      },
-      {
-        "label": "Suit",
-        "value": null
-      },
-      {
-        "label": "Hair",
-        "value": null
-      },
-      {
-        "label": "Eyes",
-        "value": null
       }
     ]
   },
@@ -52,8 +44,8 @@
       "position": "55% 40%"
     },
     {
-      "src": "/photos/editorial/sunlit-wall-tank.jpg",
-      "position": "50% 25%"
+      "src": "/photos/editorial/red-door-night.jpg",
+      "position": "45% 45%"
     },
     {
       "src": "/photos/editorial/downtown-white-shirt-full-length.jpg",
@@ -322,6 +314,16 @@
       "caption": "Front, longer hair",
       "alt": "Andy Chang digital, front, longer hair, white tank",
       "order": 27
+    },
+    {
+      "src": "/photos/editorial/red-door-night.jpg",
+      "width": 1465,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Night, Film",
+      "caption": "Night, shot on film",
+      "alt": "Andy Chang in a white tank leaning against a red door at night",
+      "order": 12.5
     }
   ]
 }
