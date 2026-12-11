@@ -209,13 +209,33 @@
       "order": 11
     },
     {
+      "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
+      "width": 669,
+      "height": 1024,
+      "section": "campaign",
+      "caption": "Sacred Imagination, apparel campaign, California",
+      "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
+      "order": 12,
+      "link": "https://www.instagram.com/sacredimagination/"
+    },
+    {
+      "src": "/photos/editorial/lifestyle-white-sweatshirt.jpg",
+      "width": 694,
+      "height": 1024,
+      "section": "campaign",
+      "caption": "Sacred Imagination, apparel campaign, California",
+      "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
+      "order": 13,
+      "link": "https://www.instagram.com/sacredimagination/"
+    },
+    {
       "src": "/photos/campaign/hyphen-teal-tee.jpg",
       "width": 423,
       "height": 634,
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 12
+      "order": 14
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -224,7 +244,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 13
+      "order": 15
     },
     {
       "src": "/photos/editorial/portrait-tank-bw.jpg",
@@ -234,7 +254,7 @@
       "shoot": "Portrait",
       "caption": "Portrait, black and white",
       "alt": "Andy Chang black and white portrait in a white tank",
-      "order": 14
+      "order": 16
     },
     {
       "src": "/photos/editorial/red-door-night.jpg",
@@ -244,7 +264,7 @@
       "shoot": "Night, Film",
       "caption": "Night, shot on film",
       "alt": "Andy Chang in a white tank leaning against a red door at night",
-      "order": 15
+      "order": 17
     },
     {
       "src": "/photos/editorial/leather-studio-headshot.jpg",
@@ -254,7 +274,7 @@
       "shoot": "Studio",
       "caption": "Studio, leather",
       "alt": "Andy Chang, Studio, leather",
-      "order": 16
+      "order": 18
     },
     {
       "src": "/photos/editorial/leather-studio-eye-contact.jpg",
@@ -264,29 +284,7 @@
       "shoot": "Studio",
       "caption": "Studio, leather",
       "alt": "Andy Chang, Studio, leather",
-      "order": 17
-    },
-    {
-      "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
-      "width": 669,
-      "height": 1024,
-      "section": "editorial",
-      "shoot": "Sacred Imagination, California",
-      "caption": "Sacred Imagination, denim jacket, California",
-      "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
-      "order": 18,
-      "link": "https://www.instagram.com/sacredimagination/"
-    },
-    {
-      "src": "/photos/editorial/lifestyle-white-sweatshirt.jpg",
-      "width": 694,
-      "height": 1024,
-      "section": "editorial",
-      "shoot": "Sacred Imagination, California",
-      "caption": "Sacred Imagination, sweatshirt, California",
-      "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
-      "order": 19,
-      "link": "https://www.instagram.com/sacredimagination/"
+      "order": 19
     },
     {
       "src": "/photos/editorial/suit-wood-eye-contact.jpg",
