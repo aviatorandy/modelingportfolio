@@ -102,7 +102,15 @@ export default function Lightbox({ photos, index, onChange }: Props) {
         )}
       </div>
 
-      <p className="px-5 py-4 text-center text-sm">{p.caption}</p>
+      <p className="px-5 py-4 text-center text-sm">
+        {p.link ? (
+          <a href={p.link} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+            {p.caption}
+          </a>
+        ) : (
+          p.caption
+        )}
+      </p>
     </div>
   );
 }

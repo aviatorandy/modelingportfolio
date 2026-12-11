@@ -13,6 +13,8 @@ export type Photo = {
   shoot?: string;
   /** Optional video path. `src` is then the cover frame. */
   video?: string;
+  /** Optional credit link (brand or photographer page). */
+  link?: string;
 };
 
 export type Stat = { label: string; value: string | null };
@@ -54,11 +56,11 @@ export const filledStats = model.stats.filter((s): s is { label: string; value: 
 
 /** Group photos by `shoot`, keeping the order they appear in. */
 export function groupByShoot(list: Photo[]) {
-  const groups: { shoot: string; photos: Photo[] }[] = [];
+  const groups: { shoot: string; link?: string; photos: Photo[] }[] = [];
   for (const p of list) {
     const name = p.shoot ?? p.caption;
     const g = groups.find((x) => x.shoot === name);
-    g ? g.photos.push(p) : groups.push({ shoot: name, photos: [p] });
+    g ? g.photos.push(p) : groups.push({ shoot: name, link: p.link, photos: [p] });
   }
   return groups;
 }

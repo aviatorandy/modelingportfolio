@@ -41,7 +41,17 @@ function Thumb({ p, onOpen, sizes, caption }: { p: Photo; onOpen: () => void; si
           />
         )}
       </button>
-      {caption && <figcaption className="mt-2 text-xs tracking-wide text-muted">{p.caption}</figcaption>}
+      {caption && (
+        <figcaption className="mt-2 text-xs tracking-wide text-muted">
+          {p.link ? (
+            <a href={p.link} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:text-ink hover:underline">
+              {p.caption}
+            </a>
+          ) : (
+            p.caption
+          )}
+        </figcaption>
+      )}
     </figure>
   );
 }
@@ -64,7 +74,15 @@ export default function Gallery({ photos, layout, showCaptions = false }: Props)
       <div className="grid gap-x-8 gap-y-12 md:grid-cols-2">
         {groupByShoot(photos).map((g) => (
           <div key={g.shoot}>
-            <h3 className="mb-3 text-xs uppercase tracking-[0.2em] text-muted">{g.shoot}</h3>
+            <h3 className="mb-3 text-xs uppercase tracking-[0.2em] text-muted">
+              {g.link ? (
+                <a href={g.link} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:text-ink hover:underline">
+                  {g.shoot} ↗
+                </a>
+              ) : (
+                g.shoot
+              )}
+            </h3>
             <div className="grid grid-cols-2 gap-3">
               {g.photos.map((p) => (
                 <Thumb key={p.src} p={p} onOpen={() => open(p)} sizes="(min-width: 768px) 25vw, 50vw" caption={false} />
