@@ -81,8 +81,8 @@
   },
   "hero": [
     {
-      "src": "/photos/editorial/leather-studio-headshot.jpg",
-      "position": "50% 30%"
+      "src": "/photos/editorial/portrait-tank-bw.jpg",
+      "position": "50% 25%"
     },
     {
       "src": "/photos/campaign/canmak-desk.jpg",
@@ -98,15 +98,25 @@
     }
   ],
   "compCard": {
-    "headshot": "/photos/editorial/leather-studio-headshot.jpg",
+    "headshot": "/photos/editorial/portrait-tank-bw.jpg",
     "images": [
       "/photos/editorial/downtown-white-shirt-full-length.jpg",
       "/photos/campaign/boulevard-headshot.jpg",
-      "/photos/editorial/sunlit-wall-tank.jpg",
+      "/photos/editorial/lifestyle-denim-jacket.jpg",
       "/photos/campaign/adidas-dome.jpg"
     ]
   },
   "images": [
+    {
+      "src": "/photos/campaign/amex-coachella.jpg",
+      "video": "/video/amex-coachella.mp4",
+      "width": 720,
+      "height": 1280,
+      "section": "campaign",
+      "caption": "American Express, Coachella festival campaign",
+      "alt": "Andy Chang in an American Express Coachella campaign video",
+      "order": 1
+    },
     {
       "src": "/photos/campaign/samsung-tv.jpg",
       "width": 1080,
@@ -114,7 +124,7 @@
       "section": "campaign",
       "caption": "Samsung, TV social campaign",
       "alt": "Andy Chang, Samsung TV social campaign",
-      "order": 1
+      "order": 2
     },
     {
       "src": "/photos/campaign/canmak-desk.jpg",
@@ -123,7 +133,7 @@
       "section": "campaign",
       "caption": "Canmak, makgeolli campaign",
       "alt": "Andy Chang, Canmak makgeolli campaign",
-      "order": 2
+      "order": 3
     },
     {
       "src": "/photos/campaign/canmak-vinyl.jpg",
@@ -132,7 +142,7 @@
       "section": "campaign",
       "caption": "Canmak, makgeolli campaign",
       "alt": "Andy Chang, Canmak makgeolli campaign",
-      "order": 3
+      "order": 4
     },
     {
       "src": "/photos/campaign/adidas-dome.jpg",
@@ -141,7 +151,7 @@
       "section": "campaign",
       "caption": "Adidas, apparel campaign with Agron",
       "alt": "Andy Chang, Adidas apparel campaign with Agron",
-      "order": 4
+      "order": 5
     },
     {
       "src": "/photos/campaign/adidas-van.jpg",
@@ -150,7 +160,7 @@
       "section": "campaign",
       "caption": "Adidas, apparel campaign with Agron",
       "alt": "Andy Chang, Adidas apparel campaign with Agron",
-      "order": 5
+      "order": 6
     },
     {
       "src": "/photos/campaign/kia-driver.jpg",
@@ -159,7 +169,7 @@
       "section": "campaign",
       "caption": "Kia, sedan campaign",
       "alt": "Andy Chang, Kia, sedan campaign",
-      "order": 6
+      "order": 7
     },
     {
       "src": "/photos/campaign/vacation-sweatshirt.jpg",
@@ -168,7 +178,7 @@
       "section": "campaign",
       "caption": "Vacation, The Vacation Sweatshirt",
       "alt": "Andy Chang, Vacation, The Vacation Sweatshirt",
-      "order": 7
+      "order": 8
     },
     {
       "src": "/photos/campaign/boulevard-headshot.jpg",
@@ -177,7 +187,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 8
+      "order": 9
     },
     {
       "src": "/photos/campaign/boulevard-phone.jpg",
@@ -186,7 +196,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 9
+      "order": 10
     },
     {
       "src": "/photos/campaign/boulevard-purple-headshot.jpg",
@@ -195,7 +205,7 @@
       "section": "campaign",
       "caption": "Boulevard",
       "alt": "Andy Chang, Boulevard",
-      "order": 10
+      "order": 11
     },
     {
       "src": "/photos/campaign/hyphen-teal-tee.jpg",
@@ -204,7 +214,7 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 11
+      "order": 12
     },
     {
       "src": "/photos/campaign/hyphen-blue-longsleeve.jpg",
@@ -213,152 +223,17 @@
       "section": "campaign",
       "caption": "Hyphen Apparel",
       "alt": "Andy Chang, Hyphen Apparel",
-      "order": 12
-    },
-    {
-      "src": "/photos/editorial/leather-studio-headshot.jpg",
-      "width": 1393,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Studio",
-      "caption": "Studio, leather",
-      "alt": "Andy Chang, Studio, leather",
       "order": 13
     },
     {
-      "src": "/photos/editorial/leather-studio-eye-contact.jpg",
-      "width": 1333,
+      "src": "/photos/editorial/portrait-tank-bw.jpg",
+      "width": 1360,
       "height": 2000,
       "section": "editorial",
-      "shoot": "Studio",
-      "caption": "Studio, leather",
-      "alt": "Andy Chang, Studio, leather",
+      "shoot": "Portrait",
+      "caption": "Portrait, black and white",
+      "alt": "Andy Chang black and white portrait in a white tank",
       "order": 14
-    },
-    {
-      "src": "/photos/editorial/suit-wood-eye-contact.jpg",
-      "width": 1326,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Black Tie, Madison Ashley Photography",
-      "caption": "Black tie, Madison Ashley Photography, Southern California",
-      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
-      "order": 15
-    },
-    {
-      "src": "/photos/editorial/suit-velvet-duo.jpg",
-      "width": 1326,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Black Tie, Madison Ashley Photography",
-      "caption": "Black tie, Madison Ashley Photography, Southern California",
-      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
-      "order": 16
-    },
-    {
-      "src": "/photos/editorial/chinatown-stairwell-bw.jpg",
-      "width": 1465,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Chinatown",
-      "caption": "Chinatown, film",
-      "alt": "Andy Chang, Chinatown, film",
-      "order": 17
-    },
-    {
-      "src": "/photos/editorial/rooftop-bw-hand-on-neck.jpg",
-      "width": 1333,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Rooftop",
-      "caption": "Rooftop",
-      "alt": "Andy Chang, Rooftop",
-      "order": 18
-    },
-    {
-      "src": "/photos/editorial/rooftop-bw-profile.jpg",
-      "width": 1333,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Rooftop",
-      "caption": "Rooftop",
-      "alt": "Andy Chang, Rooftop",
-      "order": 19
-    },
-    {
-      "src": "/photos/editorial/sunlit-wall-tank.jpg",
-      "width": 1500,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Window Light",
-      "caption": "Window light",
-      "alt": "Andy Chang, Window light",
-      "order": 20
-    },
-    {
-      "src": "/photos/editorial/downtown-white-shirt-full-length.jpg",
-      "width": 1334,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Downtown",
-      "caption": "Downtown",
-      "alt": "Andy Chang, Downtown",
-      "order": 21
-    },
-    {
-      "src": "/photos/editorial/downtown-turtleneck.jpg",
-      "width": 1334,
-      "height": 2000,
-      "section": "editorial",
-      "shoot": "Downtown",
-      "caption": "Downtown, black turtleneck",
-      "alt": "Andy Chang in a black turtleneck leaning on a ledge downtown",
-      "order": 22
-    },
-    {
-      "src": "/photos/digitals/front.jpg",
-      "width": 1333,
-      "height": 2000,
-      "section": "digitals",
-      "caption": "Front",
-      "alt": "Andy Chang, Front",
-      "order": 23
-    },
-    {
-      "src": "/photos/digitals/three-quarter.jpg",
-      "width": 1333,
-      "height": 2000,
-      "section": "digitals",
-      "caption": "Three-quarter",
-      "alt": "Andy Chang, Three-quarter",
-      "order": 24
-    },
-    {
-      "src": "/photos/digitals/side.jpg",
-      "width": 1450,
-      "height": 2000,
-      "section": "digitals",
-      "caption": "Side",
-      "alt": "Andy Chang, Side",
-      "order": 25
-    },
-    {
-      "src": "/photos/digitals/waist-up.jpg",
-      "width": 1333,
-      "height": 2000,
-      "section": "digitals",
-      "caption": "Waist up",
-      "alt": "Andy Chang, Waist up",
-      "order": 26
-    },
-    {
-      "src": "/photos/digitals/front-longer-hair.jpg",
-      "width": 1200,
-      "height": 1600,
-      "section": "digitals",
-      "caption": "Front, longer hair",
-      "alt": "Andy Chang digital, front, longer hair, white tank",
-      "order": 27
     },
     {
       "src": "/photos/editorial/red-door-night.jpg",
@@ -368,17 +243,152 @@
       "shoot": "Night, Film",
       "caption": "Night, shot on film",
       "alt": "Andy Chang in a white tank leaning against a red door at night",
-      "order": 12.5
+      "order": 15
     },
     {
-      "src": "/photos/campaign/amex-coachella.jpg",
-      "video": "/video/amex-coachella.mp4",
-      "width": 720,
-      "height": 1280,
-      "section": "campaign",
-      "caption": "American Express, Coachella festival campaign",
-      "alt": "Andy Chang in an American Express Coachella campaign video",
-      "order": 0
+      "src": "/photos/editorial/leather-studio-headshot.jpg",
+      "width": 1393,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Studio",
+      "caption": "Studio, leather",
+      "alt": "Andy Chang, Studio, leather",
+      "order": 16
+    },
+    {
+      "src": "/photos/editorial/leather-studio-eye-contact.jpg",
+      "width": 1333,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Studio",
+      "caption": "Studio, leather",
+      "alt": "Andy Chang, Studio, leather",
+      "order": 17
+    },
+    {
+      "src": "/photos/editorial/lifestyle-denim-jacket.jpg",
+      "width": 669,
+      "height": 1024,
+      "section": "editorial",
+      "shoot": "Sacred Imagination, California",
+      "caption": "Sacred Imagination, denim jacket, California",
+      "alt": "Andy Chang in a Sacred Imagination patchwork denim jacket outdoors",
+      "order": 18
+    },
+    {
+      "src": "/photos/editorial/lifestyle-white-sweatshirt.jpg",
+      "width": 694,
+      "height": 1024,
+      "section": "editorial",
+      "shoot": "Sacred Imagination, California",
+      "caption": "Sacred Imagination, sweatshirt, California",
+      "alt": "Andy Chang in a Sacred Imagination embroidered sweatshirt outdoors",
+      "order": 19
+    },
+    {
+      "src": "/photos/editorial/suit-wood-eye-contact.jpg",
+      "width": 1326,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Black Tie, Madison Ashley Photography",
+      "caption": "Black tie, Madison Ashley Photography, Southern California",
+      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
+      "order": 20
+    },
+    {
+      "src": "/photos/editorial/suit-velvet-duo.jpg",
+      "width": 1326,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Black Tie, Madison Ashley Photography",
+      "caption": "Black tie, Madison Ashley Photography, Southern California",
+      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
+      "order": 21
+    },
+    {
+      "src": "/photos/editorial/chinatown-stairwell-bw.jpg",
+      "width": 1465,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Chinatown",
+      "caption": "Chinatown, film",
+      "alt": "Andy Chang, Chinatown, film",
+      "order": 22
+    },
+    {
+      "src": "/photos/editorial/rooftop-bw-hand-on-neck.jpg",
+      "width": 1333,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Rooftop",
+      "caption": "Rooftop",
+      "alt": "Andy Chang, Rooftop",
+      "order": 23
+    },
+    {
+      "src": "/photos/editorial/downtown-white-shirt-full-length.jpg",
+      "width": 1334,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Downtown",
+      "caption": "Downtown",
+      "alt": "Andy Chang, Downtown",
+      "order": 24
+    },
+    {
+      "src": "/photos/editorial/downtown-turtleneck.jpg",
+      "width": 1334,
+      "height": 2000,
+      "section": "editorial",
+      "shoot": "Downtown",
+      "caption": "Downtown, black turtleneck",
+      "alt": "Andy Chang in a black turtleneck leaning on a ledge downtown",
+      "order": 25
+    },
+    {
+      "src": "/photos/digitals/front.jpg",
+      "width": 1333,
+      "height": 2000,
+      "section": "digitals",
+      "caption": "Front",
+      "alt": "Andy Chang, Front",
+      "order": 26
+    },
+    {
+      "src": "/photos/digitals/three-quarter.jpg",
+      "width": 1333,
+      "height": 2000,
+      "section": "digitals",
+      "caption": "Three-quarter",
+      "alt": "Andy Chang, Three-quarter",
+      "order": 27
+    },
+    {
+      "src": "/photos/digitals/side.jpg",
+      "width": 1450,
+      "height": 2000,
+      "section": "digitals",
+      "caption": "Side",
+      "alt": "Andy Chang, Side",
+      "order": 28
+    },
+    {
+      "src": "/photos/digitals/waist-up.jpg",
+      "width": 1333,
+      "height": 2000,
+      "section": "digitals",
+      "caption": "Waist up",
+      "alt": "Andy Chang, Waist up",
+      "order": 29
+    },
+    {
+      "src": "/photos/digitals/front-longer-hair.jpg",
+      "width": 1200,
+      "height": 1600,
+      "section": "digitals",
+      "caption": "Front, longer hair",
+      "alt": "Andy Chang digital, front, longer hair, white tank",
+      "order": 30
     }
   ]
 }
