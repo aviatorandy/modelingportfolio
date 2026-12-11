@@ -291,20 +291,22 @@
       "width": 1326,
       "height": 2000,
       "section": "editorial",
-      "shoot": "Black Tie, Madison Ashley Photography",
-      "caption": "Black tie, Madison Ashley Photography, Southern California",
-      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
-      "order": 20
+      "shoot": "Blue Velvet, Ashley Noelle Edwards",
+      "caption": "Blue Velvet editorial, Ashley Noelle Edwards, Los Angeles",
+      "alt": "Andy Chang in a black tuxedo for the Blue Velvet editorial by Ashley Noelle Edwards",
+      "order": 20,
+      "link": "https://www.ashleynoelleedwards.com/"
     },
     {
       "src": "/photos/editorial/suit-velvet-duo.jpg",
       "width": 1326,
       "height": 2000,
       "section": "editorial",
-      "shoot": "Black Tie, Madison Ashley Photography",
-      "caption": "Black tie, Madison Ashley Photography, Southern California",
-      "alt": "Andy Chang in a black tuxedo, photographed by Madison Ashley Photography",
-      "order": 21
+      "shoot": "Blue Velvet, Ashley Noelle Edwards",
+      "caption": "Blue Velvet editorial, Ashley Noelle Edwards, Los Angeles",
+      "alt": "Andy Chang in a black tuxedo for the Blue Velvet editorial by Ashley Noelle Edwards",
+      "order": 21,
+      "link": "https://www.ashleynoelleedwards.com/"
     },
     {
       "src": "/photos/editorial/chinatown-stairwell-bw.jpg",
