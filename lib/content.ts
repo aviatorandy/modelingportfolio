@@ -26,6 +26,7 @@ export const model = data.model as {
   tiktok: string;
   agency: string | null;
   stats: Stat[];
+  skills?: { label: string; items: string[] }[];
 };
 
 export const photos = (data.images as Photo[]).slice().sort((a, b) => a.order - b.order);

@@ -32,6 +32,51 @@
         "label": "Shoe",
         "value": "10.5"
       }
+    ],
+    "skills": [
+      {
+        "label": "Sports",
+        "items": [
+          "Basketball",
+          "Boxing",
+          "Tae Kwon Do",
+          "Tennis",
+          "Golf",
+          "Rock climbing",
+          "Snowboarding",
+          "Weightlifting",
+          "Running"
+        ]
+      },
+      {
+        "label": "Languages",
+        "items": [
+          "English",
+          "Korean",
+          "Japanese",
+          "French",
+          "Spanish"
+        ]
+      },
+      {
+        "label": "Music",
+        "items": [
+          "Guitar",
+          "Piano",
+          "Violin",
+          "Trumpet",
+          "Singing (baritone)"
+        ]
+      },
+      {
+        "label": "Other",
+        "items": [
+          "Bartending",
+          "Improv",
+          "Stand-up",
+          "Breakdancing"
+        ]
+      }
     ]
   },
   "hero": [

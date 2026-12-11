@@ -35,7 +35,7 @@ Open http://localhost:3000. The printable comp card is at `/comp-card`.
 - Editorial: keep at most 2 photos per `shoot`.
 - Video: put the .mp4 in `public/video/`, add `"video": "/video/name.mp4"` to the entry, and set `src` to a still frame used as the cover. Keep clips short (under ~5MB).
 
-To change the hero or comp card images, edit `hero` and `compCard` in the same file. Stats set to `null` are hidden.
+To change the hero or comp card images, edit `hero` and `compCard` in the same file. Stats set to `null` are hidden. Skills live under `model.skills`.
 
 3. Commit and push. Vercel redeploys automatically.
 

@@ -89,6 +89,7 @@ export default function Home() {
       <section className="pb-16">
         <SectionTitle id="contact" title="About & Contact" />
         <div className="grid gap-12 md:grid-cols-2">
+          <div>
           <dl className="grid grid-cols-2 gap-x-8 gap-y-4 text-sm sm:grid-cols-3">
             {filledStats.map((s) => (
               <div key={s.label} className="border-b border-line pb-2">
@@ -101,6 +102,18 @@ export default function Home() {
               <dd className="mt-1">{model.location}</dd>
             </div>
           </dl>
+
+          {model.skills && model.skills.length > 0 && (
+            <dl className="mt-10 space-y-4 text-sm">
+              {model.skills.map((g) => (
+                <div key={g.label}>
+                  <dt className="text-xs uppercase tracking-[0.2em] text-muted">{g.label}</dt>
+                  <dd className="mt-1 leading-relaxed">{g.items.join(" · ")}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          </div>
 
           <div className="space-y-5 text-sm">
             {model.agency && (
